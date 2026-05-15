@@ -1,0 +1,99 @@
+:root {
+  --error-color: #ff4444;
+  --success-color: #44ff44;
+  --border-color: #ccc;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+.form-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input.error {
+  border-color: var(--error-color);
+}
+
+input.success {
+  border-color: var(--success-color);
+}
+
+.password-criteria {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #f8f8f8;
+  border-radius: 4px;
+}
+
+.criteria-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.criteria-item span {
+  margin-left: 5px;
+}
+
+.criteria-item.success {
+  color: var(--success-color);
+}
+
+.criteria-item.error {
+  color: var(--error-color);
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.checkbox-group input {
+  width: auto;
+  margin-right: 10px;
+} 
